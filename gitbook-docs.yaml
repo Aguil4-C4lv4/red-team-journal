@@ -1,7 +1,6 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
-version: 1
 site:
-  title: "Jere // Red Team Journal"
+  title: Jere // Red Team Journal
   structure:
     - type: space
       key: red-team-journal
