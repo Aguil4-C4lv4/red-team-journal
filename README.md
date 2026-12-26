@@ -21,6 +21,8 @@ layout:
 
 # whoami
 
+<div align="center"><figure><img src=".gitbook/assets/sello-aguilacalva.png" alt="Sello Aguilacalva: águila en un escudo" width="300"><figcaption></figcaption></figure></div>
+
 Bienvenido a mi GitBook. Soy **Jeremías Aguado (Jere)** y me formo en ciberseguridad con foco en seguridad ofensiva, red teaming y hacking web.
 
 Acá documento todo lo que practico en laboratorios: cómo encaro cada máquina, qué comandos uso, qué salió mal y qué aprendí. La idea es tener un registro ordenado y repetible, como si fuera un informe para un cliente.
