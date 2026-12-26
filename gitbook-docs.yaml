@@ -1,0 +1,13 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: "Jere // Red Team Journal"
+  structure:
+    - type: space
+      key: red-team-journal
+      title: Red Team Journal
+      path: journal
+      default: true
+      content:
+        directory: ./
+        language: es
