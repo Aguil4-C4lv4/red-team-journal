@@ -11,15 +11,10 @@
 
 * [Starting Point](hack-the-box/starting-point/README.md)
   * [Responder](hack-the-box/starting-point/responder.md)
-* [Machines](hack-the-box/machines.md)
 
 ## OverTheWire
 
 * [Bandit 0 → 25](overthewire/bandit-0-25.md)
-
-## TryHackMe
-
-* [Rooms y desafíos](tryhackme/README.md)
 
 ## CTF
 
@@ -36,10 +31,6 @@
   * [Loom](ctf/sherlockd/loom.md)
   * [Los Bailarines](ctf/sherlockd/los-bailarines.md)
   * [Borrado Pero No Desaparecido](ctf/sherlockd/borrado-pero-no-desaparecido.md)
-
-## Web Hacking
-
-* [PortSwigger Academy](web-hacking/README.md)
 
 ## Herramientas
 
