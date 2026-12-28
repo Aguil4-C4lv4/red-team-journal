@@ -31,6 +31,9 @@
   * [Loom](ctf/sherlockd/loom.md)
   * [Los Bailarines](ctf/sherlockd/los-bailarines.md)
   * [Borrado Pero No Desaparecido](ctf/sherlockd/borrado-pero-no-desaparecido.md)
+* [idktheCTF 2026](ctf/idkthectf/README.md)
+  * [SigmaHash](ctf/idkthectf/sigmahash.md)
+  * [Stale Cookies](ctf/idkthectf/stale-cookies.md)
 
 ## Herramientas
 
